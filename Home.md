@@ -33,15 +33,3 @@ see online content on: https://unioninternationalcheminsdefer.github.io/OSDM/
 
 
 
-
-
-
-
-
-
-GTM data converter.editor - eclipse RCP application
-src/GTM/presentation - generated code (with a few changes)
-src/actions - user actions to be implemented (import/export, format conversions)
-html: - integrated help pages
-img: generated images
-
