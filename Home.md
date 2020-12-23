@@ -6,7 +6,7 @@ see online content on: https://unioninternationalcheminsdefer.github.io/OSDM/
 
 ## editor and data conversion (GTM data converter):
 
-  Online Application Guide; https://unioninternationalcheminsdefer.github.io/OSDM-Converter/
+  Online Application Guide: https://unioninternationalcheminsdefer.github.io/OSDM-Converter/
 
 * Data conversion and editing for data formats: UIC IRS 10108-1 (old) and IRS 90918-10 (new)
 * Eclipse EMF generated RCP application
