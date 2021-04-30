@@ -35,5 +35,5 @@ see online content on: https://unioninternationalcheminsdefer.github.io/OSDM/
 
 ## Meetings
 
-Second Converter Workshop: https://uic.org/com/enews/article/uic-supporting-its-members-in-the-transition-from-prifis-to-osdm-osdm-converter
+27.4.2021 Second Converter Workshop: https://uic.org/com/enews/article/uic-supporting-its-members-in-the-transition-from-prifis-to-osdm-osdm-converter
 
